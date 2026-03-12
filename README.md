@@ -1,8 +1,8 @@
 # Olá, sou o Edílson (Edy-py)! 👋
 
-### Estudante de Ciência de Computação (4º Período) | Pesquisador CNPq | Entusiasta de Ciência de Dados, ML e Otimização de Problemas 📈
+### Estudante de Ciência de Computação (5º Período) | Pesquisador CNPq | Entusiasta de Ciência de Dados, ML e Otimização de Problemas 📈
 
-Seja bem-vindo(a) ao meu universo no GitHub! Atualmente sou **Pesquisador CNPq** estudante de **Ciência de Computação** no **4º período na Universidade Federal de Catalão**, com uma grande paixão por desvendar padrões, construir modelos preditivos e otimizar soluções complexas. Acredito que o poder da **Ciência de Dados** e do **Machine Learning (ML)**, combinado com técnicas de **Otimização**, pode transformar a forma como resolvemos problemas em diversas indústrias.
+Seja bem-vindo(a) ao meu universo no GitHub! Atualmente sou **Pesquisador CNPq** estudante de **Ciência de Computação** no **5º período na Universidade Federal de Catalão**, com uma grande paixão por desvendar padrões, construir modelos preditivos e otimizar soluções complexas. Acredito que o poder da **Ciência de Dados** e do **Machine Learning (ML)**, combinado com técnicas de **Otimização**, pode transformar a forma como resolvemos problemas em diversas indústrias.
 
 Minha jornada envolve a constante busca por conhecimento e a aplicação prática de técnicas de **análise de dados** e **programação** para resolver desafios complexos e explorar o potencial da inteligência artificial.
 
