@@ -8,24 +8,34 @@ Estudante de Ciência da Computação na Universidade Federal de Catalão (UFCAT
 
 Site: [edy-py.github.io](https://edy-py.github.io/)
 
-## Projetos principais
+## Projetos reais
+
+Sistemas feitos para uso de empresas, da atlética e da pesquisa.
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| [Plano de corte 1D](https://github.com/Edy-py/Cutting-Stock-Problem---1D) | Calcula como cortar barras gastando menos material, com algoritmo genético | Python, Pymoo, Streamlit |
-| [Gestão de estoque e vendas](https://github.com/Edy-py/Gerenciamento_edsonPortoes) | Sistema em uso na Edson Portões: estoque, vendas e lucro | Streamlit, PostgreSQL, SQLAlchemy, pytest |
-| [Portal da Atlética Frenética](https://github.com/Edy-py/Frenetica) | Loja, vendas, estoque, sócios e mensagens, com cinco perfis de acesso | Streamlit, PostgreSQL, Plotly, PyAutoGUI |
-| [Orçamentos e recibos em PDF](https://github.com/Edy-py/streamlitpdf) | Transforma um formulário em documento pronto para o cliente | Streamlit, ReportLab, pandas |
-| [Plataforma Simplex](https://github.com/Edy-py/PlataformaSimplex) | Resolve programação linear passo a passo: Primal, Dual e Big M | Streamlit, NumPy, pandas |
-| [Plataforma EnergyPlus](https://github.com/Edy-py/Plataforma_Energyplus) | Simula edificações e mede horas de conforto térmico | EnergyPlus, Docker, Streamlit |
-| [Alocação com Hopcroft-Karp](https://github.com/Edy-py/Algoritmo_Hopcroft_Karp_TG) | Encontra o emparelhamento máximo em grafos bipartidos | Python, NetworkX, Streamlit |
-| [Tutorial de UQpy](https://github.com/Edy-py/Tutorial_UQPy) | Introdução à quantificação de incertezas | Python, UQpy, Matplotlib |
+| **[Gestão de estoque e vendas](https://github.com/Edy-py/Gerenciamento_edsonPortoes)** | Sistema em uso na Edson Portões: estoque, vendas e lucro | Streamlit, PostgreSQL, SQLAlchemy, pytest |
+| **[Orçamentos e recibos em PDF](https://github.com/Edy-py/streamlitpdf)** | Transforma um formulário em documento pronto para o cliente da Edson Portões | Streamlit, ReportLab, pandas |
+| **[Portal da Atlética Frenética](https://github.com/Edy-py/Frenetica)** | Loja, vendas, estoque, sócios e mensagens, com cinco perfis de acesso | Streamlit, PostgreSQL, Plotly, PyAutoGUI |
+| **[Plano de corte 1D](https://github.com/Edy-py/Cutting-Stock-Problem---1D)** | Mostra ao serralheiro como cortar barras gastando menos material | Python, Pymoo, Streamlit |
+| **[Plataforma EnergyPlus](https://github.com/Edy-py/Plataforma_Energyplus)** | Simula edificações e mede horas de conforto térmico, feita na iniciação científica | EnergyPlus, Docker, Streamlit |
 
-## Outros projetos
+## Projetos acadêmicos e pessoais
 
-- **Otimização e finanças:** [API de gestão financeira](https://github.com/Edy-py/palataformaGestaoFinanceira) (em desenvolvimento, Flask e PuLP), [testes de otimização com EnergyPlus](https://github.com/Edy-py/TestePymoo), [preços de ações do Ibovespa](https://github.com/Edy-py/stremlitStudy)
-- **Aplicações:** [locadora de jogos](https://github.com/Edy-py/TrabalhoFinal_POO) (Java, Swing e PostgreSQL), [batalha RPG objeto-relacional](https://github.com/Edy-py/Trabalho2_BD) (SQLAlchemy), [Corrida da Boa Alimentação](https://github.com/Edy-py/Ifinity_run) (jogo em pygame), [gerenciador de arquivos](https://github.com/Edy-py/Trabalho_OC_gerenciadorArquivos) (terminal)
-- **Estudos em Java:** [estruturas de dados](https://github.com/Edy-py/EstruturadeDados), [estrutura de dados 2](https://github.com/Edy-py/EstruturaDeDados2), [orientação a objetos e threads](https://github.com/Edy-py/Programa-oOrientadaObjeto), [laboratório de programação](https://github.com/Edy-py/LAB3), [login com hash MD5](https://github.com/Edy-py/MD5_hash)
+- [Plataforma Simplex](https://github.com/Edy-py/PlataformaSimplex): resolve programação linear passo a passo, com Primal, Dual e Big M
+- [Alocação com Hopcroft-Karp](https://github.com/Edy-py/Algoritmo_Hopcroft_Karp_TG): emparelhamento máximo em grafos bipartidos, com visualização
+- [Locadora de jogos](https://github.com/Edy-py/TrabalhoFinal_POO): aplicação desktop em Java, Swing e PostgreSQL
+- [Batalha RPG objeto-relacional](https://github.com/Edy-py/Trabalho2_BD): herança e polimorfismo em tabelas, com SQLAlchemy
+- [Corrida da Boa Alimentação](https://github.com/Edy-py/Ifinity_run): jogo em pygame
+- [Gerenciador de arquivos](https://github.com/Edy-py/Trabalho_OC_gerenciadorArquivos): aplicação de terminal em Python
+- [API de gestão financeira](https://github.com/Edy-py/palataformaGestaoFinanceira): Flask e PuLP, projeto pessoal em desenvolvimento
+
+## Tutoriais e estudos
+
+- [Tutorial de UQpy](https://github.com/Edy-py/Tutorial_UQPy): introdução à quantificação de incertezas em Python
+- [Otimização com EnergyPlus](https://github.com/Edy-py/TestePymoo): testes com Pymoo
+- [Preços de ações do Ibovespa](https://github.com/Edy-py/stremlitStudy): estudo de Streamlit
+- Java: [estruturas de dados](https://github.com/Edy-py/EstruturadeDados), [estrutura de dados 2](https://github.com/Edy-py/EstruturaDeDados2), [orientação a objetos e threads](https://github.com/Edy-py/Programa-oOrientadaObjeto), [laboratório de programação](https://github.com/Edy-py/LAB3) e [login com hash MD5](https://github.com/Edy-py/MD5_hash)
 
 ## Tecnologias
 
